@@ -4,6 +4,8 @@ An interactive prototype for planning inspections at an offshore wind farm.
 
 **[Open the prototype](https://irynachelombitko.github.io/northline-demo/)**
 
+[Explore all 80 turbines](https://irynachelombitko.github.io/northline-demo/#ops/map) or switch to **Planned work** for the five turbines with work orders. Three visits are at risk in the opening scenario. The farm, sectors and schedule are fictional.
+
 ## Try a shift at North Bank
 
 1. Select **T-07** on the map. The turbine is generating power, but rising waves put its inspection at risk.
